@@ -1,1 +1,165 @@
-PLACEHOLDER
+{
+  "episodes": [
+    {
+      "id": "2026-12-03",
+      "air": "Thursday, December 3",
+      "slot": "6:30 a.m. ET",
+      "title": "Singularity note, post-quantum joint statement, Gemini Live voices, no launch",
+      "dek": "Previous 24 hours: Elon on singularity and Starlink rescue, Neuralink Blindsight, joint PQC statement, OpenAI Build and Salesforce, Nvidia OpenShell and industrial AI, Gemini 4 Live and Translate. No new launch.",
+      "audio": "b64:https://raw.githubusercontent.com/TodorPapazov/good-morning-ai/main/audio/2026-12-03.b64",
+      "host": "Leo Ward",
+      "show": "Good Morning AI",
+      "clock": {
+        "duration": 180,
+        "starts": {
+          "open": 0,
+          "spacex": 15,
+          "anthropic": 45,
+          "openai": 75,
+          "nvidia": 105,
+          "google": 135,
+          "close": 165
+        }
+      },
+      "sections": [
+        {
+          "id": "open",
+          "kicker": "Cold open",
+          "headline": "Thursday morning roundup",
+          "dek": "The previous twenty-four hours in AI and space.",
+          "reaction": "",
+          "paragraphs": [
+            "Good morning. This is Leo Ward with Good Morning AI. Thursday, December third. The previous twenty-four hours in AI and space."
+          ],
+          "sources": []
+        },
+        {
+          "id": "spacex",
+          "kicker": "SpaceX / xAI",
+          "headline": "Singularity note; Starlink rescue; Neuralink Blindsight; no launch",
+          "dek": "Elon on the singularity. Kazakhstan snow rescue. First Blindsight implant soon.",
+          "reaction": "No new launch in the window.",
+          "paragraphs": [
+            "SpaceX and xAI: Elon Musk posted welcome to the singularity in response to a video. Starlink helped rescue two men trapped in snow in Kazakhstan with no mobile signal. Rescuers used Starlink on their vehicle to locate them. Neuralink shared a 2026 update, and Elon noted the first Blindsight implant is coming soon. No new launch in the window."
+          ],
+          "sources": [
+            {
+              "name": "Elon Musk",
+              "handle": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2128390246526259502"
+            },
+            {
+              "name": "Elon Musk",
+              "handle": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2128383114523123984"
+            },
+            {
+              "name": "Elon Musk",
+              "handle": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2128377390011191429"
+            }
+          ]
+        },
+        {
+          "id": "anthropic",
+          "kicker": "Anthropic",
+          "headline": "Joint post-quantum statement; AI wellbeing study",
+          "dek": "Industry call to accelerate NIST PQC migration. Observational study on intentional use.",
+          "reaction": "Supporting the transition and early wellbeing research.",
+          "paragraphs": [
+            "Anthropic: Joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle supporting the U.S. government guidance to accelerate migration to NIST post-quantum cryptography standards. They are working to support the change across the internet. Separately, Anthropic ran an observational study of about two thousand Claude users on wellbeing. How much people used AI did not say much; intentional use linked to higher wellbeing. A small dip in capability feelings was steepest among younger users who used it less intentionally."
+          ],
+          "sources": [
+            {
+              "name": "Anthropic",
+              "handle": "@AnthropicAI",
+              "href": "https://x.com/AnthropicAI/status/2128328091781226844"
+            },
+            {
+              "name": "Anthropic",
+              "handle": "@AnthropicAI",
+              "href": "https://x.com/AnthropicAI/status/2128191064435802542"
+            }
+          ]
+        },
+        {
+          "id": "openai",
+          "kicker": "OpenAI",
+          "headline": "Joint PQC statement; Build agreement; Salesforce expansion; AWS data centers",
+          "dek": "Models to Build. Salesforce plugin. On-prem inference with Bedrock.",
+          "reaction": "Expanding availability and partnerships.",
+          "paragraphs": [
+            "OpenAI: Same joint statement on post-quantum cryptography. They reached a new agreement with SpaceX bringing OpenAI models including Astra to Build, formerly Cursor. Expanding partnership with Salesforce: enhanced plugin brings sales, marketing, and revenue workflows to ChatGPT and dots. Teams can delegate work while staying within permissions. Customers can now run models inside their own data centers with AWS AI Factories through Amazon Bedrock. Inference stays in the customer's security perimeter."
+          ],
+          "sources": [
+            {
+              "name": "OpenAI",
+              "handle": "@OpenAI",
+              "href": "https://x.com/OpenAI/status/2128337212819357795"
+            },
+            {
+              "name": "OpenAI",
+              "handle": "@OpenAI",
+              "href": "https://x.com/OpenAI/status/2128275305320399293"
+            }
+          ]
+        },
+        {
+          "id": "nvidia",
+          "kicker": "Nvidia",
+          "headline": "OpenShell for agents; grid scenarios; industrial expansion",
+          "dek": "Seatbelt for safer agents. Electricity planning. Manufacturing with Omniverse and Cosmos.",
+          "reaction": "Focus on safer agents and American manufacturing.",
+          "paragraphs": [
+            "Nvidia: They highlighted OpenShell as the three-point seatbelt for agents, helping developers build safer agents. Modeling a billion grid scenarios in a day could help plan for America's growing electricity needs, with a project aiming to make nuclear reactor design and permitting ten times faster. America's industrial expansion is picking up speed. Nvidia and partners are bringing agents, simulation, and accelerated computing into American manufacturing, from Nemotron-powered coding tools to factory digital twins with Omniverse and Cosmos-generated data."
+          ],
+          "sources": [
+            {
+              "name": "NVIDIA AI",
+              "handle": "@NVIDIAAI",
+              "href": "https://x.com/NVIDIAAI/status/2128260564975513752"
+            },
+            {
+              "name": "NVIDIA",
+              "handle": "@nvidia",
+              "href": "https://x.com/nvidia/status/2128272228483568008"
+            }
+          ]
+        },
+        {
+          "id": "google",
+          "kicker": "Google",
+          "headline": "Post-quantum support; Gemini 4 Live and Translate",
+          "dek": "Industry transition. Two thousand voices, proactive video, faster translation.",
+          "reaction": "Rolling out new audio models.",
+          "paragraphs": [
+            "Google: Sundar Pichai noted it is good to see the industry coming together on the post-quantum crypto transition. Google DeepMind is releasing two new Gemini Audio models. Gemini 4 Live for fast natural voice conversations with optional thinking, and Gemini 4 Live Translate for quicker accurate spoken translation across more than seventy languages. Both bring over two thousand expressive voices to Google AI Studio and the Gemini Live API. Proactive video lets Gemini watch a camera or screen and chime in only when helpful. Rolling out across platforms including Antigravity, Gemini Live, Search Live, Translate, and Meet."
+          ],
+          "sources": [
+            {
+              "name": "Sundar Pichai",
+              "handle": "@sundarpichai",
+              "href": "https://x.com/sundarpichai/status/2128331825252823318"
+            },
+            {
+              "name": "Google DeepMind",
+              "handle": "@GoogleDeepMind",
+              "href": "https://x.com/GoogleDeepMind/status/2128176059686248660"
+            }
+          ]
+        },
+        {
+          "id": "close",
+          "kicker": "Close",
+          "headline": "Overnight picture",
+          "dek": "Crypto transition, models, tools, and voices.",
+          "reaction": "",
+          "paragraphs": [
+            "That is the overnight picture. Have a good day."
+          ],
+          "sources": []
+        }
+      ]
+    }
+  ]
+}
