@@ -1,1 +1,1 @@
-$(cat /workspace/artifacts/updated_catalog.json)
+$(cat /tmp/full_catalog.json)
