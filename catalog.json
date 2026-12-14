@@ -1,6 +1,140 @@
 {
   "episodes": [
     {
+      "id": "2026-12-14",
+      "air": "Monday, December 14",
+      "slot": "6:30 a.m. ET",
+      "title": "Weekend catch-up: USSF-321 launch, Singularity, Astra lobster salad",
+      "dek": "Weekend catch-up: Falcon 9 USSF-321, Elon on Singularity and Tesla update, quiet labs, Astra capabilities.",
+      "audio": "b64:https://raw.githubusercontent.com/TodorPapazov/good-morning-ai/main/audio/2026-12-14.b64",
+      "host": "Leo Ward",
+      "show": "Good Morning AI",
+      "clock": {
+        "duration": 110.0,
+        "starts": {
+          "open": 0.0,
+          "spacex": 12.0,
+          "anthropic": 35.0,
+          "openai": 50.0,
+          "nvidia": 70.0,
+          "google": 85.0,
+          "close": 100.0
+        }
+      },
+      "sections": [
+        {
+          "id": "open",
+          "kicker": "Cold open",
+          "headline": "Monday weekend catch-up",
+          "dek": "Everything since Friday's show through Monday 6:30 a.m. Eastern.",
+          "reaction": "",
+          "paragraphs": [
+            "Good morning. This is Leo Ward with Good Morning AI. Monday, December fourteenth. This is the weekend catch-up. Covering everything since Friday's show, Saturday and Sunday through Monday six thirty a.m. Eastern."
+          ],
+          "sources": []
+        },
+        {
+          "id": "spacex",
+          "kicker": "SpaceX / xAI",
+          "headline": "USSF-321 launch; Singularity and Tesla update",
+          "dek": "Falcon 9 from California, droneship landing. Elon on Singularity.",
+          "reaction": "Launch went up early this morning.",
+          "paragraphs": [
+            "SpaceX launched a Falcon 9 with the USSF-321 mission to orbit from California early this morning. The first stage landed on the Of Course I Still Love You droneship. Elon Musk posted that we are in the Singularity, and highlighted the Tesla Christmas Holiday Update which includes Grok Bot features. No other major xAI announcements over the weekend. No new launch beyond this one."
+          ],
+          "sources": [
+            {
+              "name": "SpaceX",
+              "handle": "@SpaceX",
+              "href": "https://x.com/SpaceX/status/2132379375354232869"
+            },
+            {
+              "name": "Elon Musk",
+              "handle": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2132360079894528453"
+            },
+            {
+              "name": "Elon Musk",
+              "handle": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2132359523713376745"
+            }
+          ]
+        },
+        {
+          "id": "anthropic",
+          "kicker": "Anthropic",
+          "headline": "Quiet over the weekend",
+          "dek": "No major new announcements.",
+          "reaction": "Labs were quiet.",
+          "paragraphs": [
+            "Anthropic was quiet over the weekend with no major new announcements from official accounts."
+          ],
+          "sources": []
+        },
+        {
+          "id": "openai",
+          "kicker": "OpenAI",
+          "headline": "GPT-6.3 Astra capabilities and math update",
+          "dek": "Sam Altman on software, math, robots, lobster salad.",
+          "reaction": "Continued model progress.",
+          "paragraphs": [
+            "Sam Altman noted that GPT-6.3 Astra can create complex software systems, discover new math, automate big chunks of boring work, control robots, and even order you a lobster salad. There was also a transcendent update to their math repository."
+          ],
+          "sources": [
+            {
+              "name": "Sam Altman",
+              "handle": "@sama",
+              "href": "https://x.com/sama/status/2131870791688175710"
+            },
+            {
+              "name": "Sam Altman",
+              "handle": "@sama",
+              "href": "https://x.com/sama/status/2131815797458923800"
+            }
+          ]
+        },
+        {
+          "id": "nvidia",
+          "kicker": "Nvidia",
+          "headline": "Quiet over the weekend",
+          "dek": "Light engagement only.",
+          "reaction": "No major new announcements.",
+          "paragraphs": [
+            "Nvidia was relatively quiet over the weekend, with only light engagement posts from official accounts. No major new product announcements."
+          ],
+          "sources": []
+        },
+        {
+          "id": "google",
+          "kicker": "Google",
+          "headline": "Quiet on major AI fronts",
+          "dek": "Minor Gemini App note.",
+          "reaction": "Labs were quiet.",
+          "paragraphs": [
+            "Google was quiet on major AI developments over the weekend. The Gemini App posted a minor note about a fix underway."
+          ],
+          "sources": [
+            {
+              "name": "Google Gemini",
+              "handle": "@GeminiApp",
+              "href": "https://x.com/GeminiApp/status/2132356697612276097"
+            }
+          ]
+        },
+        {
+          "id": "close",
+          "kicker": "Close",
+          "headline": "Weekend picture",
+          "dek": "Catch-up complete.",
+          "reaction": "",
+          "paragraphs": [
+            "That is the weekend picture. Have a good day."
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-11",
       "air": "Friday, December 11",
       "slot": "6:30 a.m. ET",
