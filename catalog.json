@@ -1,6 +1,167 @@
 {
   "episodes": [
     {
+      "id": "2026-12-15",
+      "air": "Tuesday, December 15",
+      "slot": "6:30 a.m. ET",
+      "title": "Grok Bot apps, Claude widgets, ChatGPT Skydive, Nemotron Labs, Gemini agent",
+      "dek": "Previous 24 hours: Grok app builder, Claude Home Screen widgets, Skydive rollout, open model adaptation, Gemini agent.",
+      "audio": "b64:https://raw.githubusercontent.com/TodorPapazov/good-morning-ai/main/audio/2026-12-15.b64",
+      "host": "Leo Ward",
+      "show": "Good Morning AI",
+      "clock": {
+        "duration": 180.0,
+        "starts": {
+          "open": 0.0,
+          "spacex": 15.0,
+          "anthropic": 45.0,
+          "openai": 75.0,
+          "nvidia": 105.0,
+          "google": 135.0,
+          "close": 165.0
+        }
+      },
+      "sections": [
+        {
+          "id": "open",
+          "kicker": "Cold open",
+          "headline": "Tuesday morning roundup",
+          "dek": "The last twenty-four hours in AI and space.",
+          "reaction": "",
+          "paragraphs": [
+            "Good morning. This is Leo Ward with Good Morning AI. Tuesday, December fifteenth. Covering the previous twenty-four hours ending six thirty a.m. Eastern."
+          ],
+          "sources": []
+        },
+        {
+          "id": "spacex",
+          "kicker": "SpaceX / xAI",
+          "headline": "Grok Bot builds and deploys apps; Starship Flight 16 target",
+          "dek": "App builder with hosting and auth. No new launch. Flight 16 as early as Sunday.",
+          "reaction": "No new launch in the window.",
+          "paragraphs": [
+            "Grok Bot can now build and deploy apps, with hosting, a database, and user sign-in built in. Elon Musk posted, make and manage apps with Grok Bot. SpaceX noted it is one month since the first Starship catch. Flight 16 is targeting to launch as early as Sunday, December twentieth, pending regulatory approval. No new launch in this window. Elon also commented on widescale Cybercab rollout and shared thoughts on singularity indicators as agents do more work, and on the power efficiency of electric vehicles even if the grid is hydrocarbon powered."
+          ],
+          "sources": [
+            {
+              "name": "Elon Musk",
+              "handle": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2132729718835425443"
+            },
+            {
+              "name": "SpaceX",
+              "handle": "@SpaceX",
+              "href": "https://x.com/SpaceX/status/2132551060375933140"
+            },
+            {
+              "name": "Elon Musk",
+              "handle": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2132721820797161501"
+            }
+          ]
+        },
+        {
+          "id": "anthropic",
+          "kicker": "Anthropic",
+          "headline": "Claude Home Screen widgets in beta",
+          "dek": "Custom widgets from description, pulling from connected apps.",
+          "reaction": "Official Anthropic quiet; Claude feature released.",
+          "paragraphs": [
+            "Anthropic was quiet on the official account. Claude released Home Screen widgets in beta on Pro, Max, and Ultra plans, for iOS 26.4 or later and Android 12 or later. Describe what you want to see, like notes for your next meeting or a scoreboard, and Claude builds it. Widgets can pull from an app you connect and stay up to date. On Android you can scroll through and type into the widgets."
+          ],
+          "sources": [
+            {
+              "name": "Claude",
+              "handle": "@claudeai",
+              "href": "https://x.com/claudeai/status/2132534213522149429"
+            }
+          ]
+        },
+        {
+          "id": "openai",
+          "kicker": "OpenAI",
+          "headline": "Skydive rolls out in ChatGPT desktop; human understanding limits",
+          "dek": "Fast desktop feature for Pro users; thinking on control and accountability.",
+          "reaction": "New capability and policy thinking.",
+          "paragraphs": [
+            "Skydive is rolling out today in the ChatGPT desktop app for macOS to Pro users outside the EEA, UK, and Switzerland, and Business Premium users everywhere. Sam Altman said Skydive is very fast and when it works well you feel like a superhero. It is a small reminder of how much better technology can get. OpenAI also shared thinking on preserving human understanding as essential to keeping people in control of technology, including steps to make models' work easier to understand and evaluate, maintain human accountability, and keep research under human direction."
+          ],
+          "sources": [
+            {
+              "name": "OpenAI",
+              "handle": "@OpenAI",
+              "href": "https://x.com/OpenAI/status/2132557299093017008"
+            },
+            {
+              "name": "Sam Altman",
+              "handle": "@sama",
+              "href": "https://x.com/sama/status/2132570430586376613"
+            },
+            {
+              "name": "OpenAI",
+              "handle": "@OpenAI",
+              "href": "https://x.com/OpenAI/status/2132612939320553826"
+            }
+          ]
+        },
+        {
+          "id": "nvidia",
+          "kicker": "Nvidia",
+          "headline": "Nemotron Labs on adapting open models; agent safety",
+          "dek": "Six ways for company tasks; safety in every layer.",
+          "reaction": "Practical adaptation focus.",
+          "paragraphs": [
+            "In the latest NVIDIA Nemotron Labs, they look at six ways teams are adapting open models to their work, such as searching company documents, reviewing code, and researching legal cases, with improvements in accuracy, response times, and cost. They also posted on building agents that do what you intend, with safety built into every layer. And a reminder: it is en-VID-ee-uh."
+          ],
+          "sources": [
+            {
+              "name": "NVIDIA",
+              "handle": "@nvidia",
+              "href": "https://x.com/nvidia/status/2132611689598042429"
+            },
+            {
+              "name": "NVIDIA AI",
+              "handle": "@NVIDIAAI",
+              "href": "https://x.com/NVIDIAAI/status/2132602310790684985"
+            }
+          ]
+        },
+        {
+          "id": "google",
+          "kicker": "Google",
+          "headline": "Gemini agent rolling out free",
+          "dek": "Agent tab for continuous conversation in select countries.",
+          "reaction": "New agent capability.",
+          "paragraphs": [
+            "The new Gemini agent is rolling out today and ramping up over the coming days, free of charge for eligible users in the U.S., Canada, Australia, and South Korea. Select the new Agent tab from the left menu in Gemini. It is built to stay steps ahead whether you are typing or talking it out Live, with quick questions, ongoing plans, and background errands in one continuous conversation that remembers where you left off."
+          ],
+          "sources": [
+            {
+              "name": "Google Gemini",
+              "handle": "@GeminiApp",
+              "href": "https://x.com/GeminiApp/status/2132522689176973396"
+            },
+            {
+              "name": "Google",
+              "handle": "@Google",
+              "href": "https://x.com/Google/status/2132523506436903388"
+            }
+          ]
+        },
+        {
+          "id": "close",
+          "kicker": "Close",
+          "headline": "Overnight picture",
+          "dek": "Apps, widgets, Skydive, adaptation, agent.",
+          "reaction": "",
+          "paragraphs": [
+            "That is the overnight picture. Have a good day."
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-14",
       "air": "Monday, December 14",
       "slot": "6:30 a.m. ET",
