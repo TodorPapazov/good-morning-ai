@@ -1,1 +1,515 @@
-PLACEHOLDER_CATALOG_FULL_CONTENT_HERE
+{
+  "episodes": [
+    {
+      "id": "2026-12-18",
+      "air": "Friday, December 18",
+      "slot": "6:30 a.m. ET",
+      "title": "Claude voice features and ZDR, OpenAI impact report, quiet launches",
+      "dek": "Previous 24 hours: Anthropic voice and safeguards, OpenAI benefit report, Elon on Cybercab and Grok Bot.",
+      "audio": "b64:https://raw.githubusercontent.com/TodorPapazov/good-morning-ai/main/audio/2026-12-18.b64",
+      "host": "Leo Ward",
+      "show": "Good Morning AI",
+      "clock": {
+        "duration": 85.0,
+        "starts": {
+          "open": 0.0,
+          "spacex": 8.0,
+          "anthropic": 22.0,
+          "openai": 45.0,
+          "nvidia": 60.0,
+          "google": 70.0,
+          "close": 80.0
+        }
+      },
+      "sections": [
+        {
+          "id": "open",
+          "kicker": "Cold open",
+          "headline": "Friday morning roundup",
+          "dek": "The previous twenty-four hours in AI and space.",
+          "reaction": "",
+          "paragraphs": [
+            "Good morning. This is Leo Ward with Good Morning AI. Friday, December eighteenth. Covering the previous twenty-four hours ending six-thirty a.m. Eastern."
+          ],
+          "sources": []
+        },
+        {
+          "id": "spacex",
+          "kicker": "SpaceX / xAI",
+          "headline": "Cybercab, winter wonderland, Grok Bot tips; no launch",
+          "dek": "Elon posts on Tesla features and Grok Bot. No new launch.",
+          "reaction": "No new launch overnight.",
+          "paragraphs": [
+            "SpaceX and xAI were quiet on new launches overnight. Elon Musk posted that Cybercab is something special, and highlighted Tesla Reality View turning any scene into a winter wonderland in the Christmas release. He also encouraged trying Grok Bot by giving it access to email and text messages to boost productivity."
+          ],
+          "sources": [
+            {
+              "name": "Elon Musk",
+              "handle": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2133805106453770650"
+            },
+            {
+              "name": "Elon Musk",
+              "handle": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2133804453341868472"
+            },
+            {
+              "name": "Elon Musk",
+              "handle": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2133784622580527429"
+            }
+          ]
+        },
+        {
+          "id": "anthropic",
+          "kicker": "Anthropic",
+          "headline": "ZDR beta, live translation, voice features",
+          "dek": "Zero data retention, quick write, 50 languages voice, podcast.",
+          "reaction": "New voice and privacy options.",
+          "paragraphs": [
+            "Anthropic and Claude announced that companies building products on the Claude Platform can now offer their eligible customers zero data retention with Enterprise Frontier Safeguards, available in public beta. Claude can now do live translation when sharing your phone, voice mode in fifty languages, and quick write to talk rather than type in almost any app on your computer. They also have a podcast episode about Claude Conjectures from the biology team."
+          ],
+          "sources": [
+            {
+              "name": "Claude",
+              "handle": "@claudeai",
+              "href": "https://x.com/claudeai/status/2133640163351777650"
+            },
+            {
+              "name": "Claude",
+              "handle": "@claudeai",
+              "href": "https://x.com/claudeai/status/2133624240683589660"
+            },
+            {
+              "name": "Anthropic",
+              "handle": "@AnthropicAI",
+              "href": "https://x.com/AnthropicAI/status/2133613684727615524"
+            }
+          ]
+        },
+        {
+          "id": "openai",
+          "kicker": "OpenAI",
+          "headline": "First Public Benefit Impact Report",
+          "dek": "Progress on mission objectives; annual release planned.",
+          "reaction": "Transparency on impact.",
+          "paragraphs": [
+            "OpenAI published their first Public Benefit Impact Report, showing progress on advancing the AI frontier for humanity, broadly distributing AI’s benefits, protecting people and preserving human control, and growing responsibly. They will release this annually."
+          ],
+          "sources": [
+            {
+              "name": "OpenAI",
+              "handle": "@OpenAI",
+              "href": "https://x.com/OpenAI/status/2133672576673026071"
+            }
+          ]
+        },
+        {
+          "id": "nvidia",
+          "kicker": "Nvidia",
+          "headline": "Nemotron Coalition thanks; quiet otherwise",
+          "dek": "Thanks to partners; proud to build with Mistral.",
+          "reaction": "Labs relatively quiet.",
+          "paragraphs": [
+            "Nvidia was relatively quiet. They posted thanks to their Nemotron Coalition partners for building frontier open models, and noted being proud to build with Mistral AI."
+          ],
+          "sources": [
+            {
+              "name": "NVIDIA AI",
+              "handle": "@NVIDIAAI",
+              "href": "https://x.com/NVIDIAAI/status/2133667797448446247"
+            },
+            {
+              "name": "NVIDIA AI",
+              "handle": "@NVIDIAAI",
+              "href": "https://x.com/NVIDIAAI/status/2133671463387595201"
+            }
+          ]
+        },
+        {
+          "id": "google",
+          "kicker": "Google",
+          "headline": "Entertainment and Finance app; quiet on AI",
+          "dek": "BTS trending, Google Finance on iOS.",
+          "reaction": "Labs quiet on new AI developments.",
+          "paragraphs": [
+            "Google was quiet on new AI developments overnight. Their posts focused on entertainment, like the BTS reunion as a top trending comeback of 2026, and the launch of the Google Finance app on iOS for real-time market data."
+          ],
+          "sources": [
+            {
+              "name": "Google",
+              "handle": "@Google",
+              "href": "https://x.com/Google/status/2133718568600498511"
+            },
+            {
+              "name": "Google",
+              "handle": "@Google",
+              "href": "https://x.com/Google/status/2133696007418630525"
+            }
+          ]
+        },
+        {
+          "id": "close",
+          "kicker": "Close",
+          "headline": "Overnight picture",
+          "dek": "Voice features, impact report, no launches.",
+          "reaction": "",
+          "paragraphs": [
+            "That is the overnight picture. Have a good day."
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
+      "id": "2026-10-27",
+      "air": "Tuesday, October 27",
+      "slot": "6:30 a.m. ET",
+      "title": "Anthropic GSA deal and life sciences; quiet elsewhere",
+      "dek": "Previous 24 hours: GSA partnership, drug discovery, no launches.",
+      "audio": "b64:https://raw.githubusercontent.com/TodorPapazov/good-morning-ai/main/audio/2026-10-27.b64",
+      "host": "Leo Ward",
+      "show": "Good Morning AI",
+      "clock": {
+        "duration": 52.0,
+        "starts": {
+          "open": 0.0,
+          "spacex": 7.0,
+          "anthropic": 16.0,
+          "openai": 32.0,
+          "nvidia": 40.0,
+          "google": 45.0,
+          "close": 48.0
+        }
+      },
+      "sections": [
+        {
+          "id": "open",
+          "kicker": "Cold open",
+          "headline": "Tuesday morning roundup",
+          "dek": "The previous twenty-four hours in AI and space.",
+          "reaction": "",
+          "paragraphs": [
+            "Good morning. This is Leo Ward with Good Morning AI. Tuesday, October twenty-seventh."
+          ],
+          "sources": []
+        },
+        {
+          "id": "spacex",
+          "kicker": "SpaceX / xAI",
+          "headline": "Quiet on launches; Elon posts feedback",
+          "dek": "No new launch overnight.",
+          "reaction": "Labs quiet on major announcements.",
+          "paragraphs": [
+            "SpaceX and xAI were quiet on new launches. Elon Musk posted that a major fail will get fixed pronto."
+          ],
+          "sources": [
+            {
+              "name": "Elon Musk",
+              "handle": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2115146400988369300"
+            }
+          ]
+        },
+        {
+          "id": "anthropic",
+          "kicker": "Anthropic",
+          "headline": "GSA OneGov partnership; life sciences progress",
+          "dek": "Claude to governments at 40% off; drug discovery results.",
+          "reaction": "Expanded government access and science work.",
+          "paragraphs": [
+            "Anthropic expanded their partnership with the US GSA under a new OneGov agreement, bringing Claude to federal, state, local, tribal, and territorial governments at forty percent off. They shared early results from drug discovery efforts and research partnerships in life sciences."
+          ],
+          "sources": [
+            {
+              "name": "Anthropic",
+              "handle": "@AnthropicAI",
+              "href": "https://x.com/AnthropicAI/status/2115207004293853358"
+            },
+            {
+              "name": "Anthropic",
+              "handle": "@AnthropicAI",
+              "href": "https://x.com/AnthropicAI/status/2115178675050307942"
+            }
+          ]
+        },
+        {
+          "id": "openai",
+          "kicker": "OpenAI",
+          "headline": "Quiet overnight",
+          "dek": "Some retweets on scientific work.",
+          "reaction": "Labs were quiet.",
+          "paragraphs": [
+            "OpenAI was relatively quiet, with some retweets on scientific collaborations."
+          ],
+          "sources": []
+        },
+        {
+          "id": "nvidia",
+          "kicker": "Nvidia",
+          "headline": "Quiet overnight",
+          "dek": "No major new posts.",
+          "reaction": "Labs were quiet.",
+          "paragraphs": [
+            "Nvidia was quiet overnight."
+          ],
+          "sources": []
+        },
+        {
+          "id": "google",
+          "kicker": "Google",
+          "headline": "Quiet on AI fronts",
+          "dek": "No major AI posts.",
+          "reaction": "Labs were quiet.",
+          "paragraphs": [
+            "Google was quiet on new AI developments."
+          ],
+          "sources": []
+        },
+        {
+          "id": "close",
+          "kicker": "Close",
+          "headline": "Overnight picture",
+          "dek": "Government deal and science progress.",
+          "reaction": "",
+          "paragraphs": [
+            "That is the overnight picture. Have a good day."
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
+      "id": "2026-10-26",
+      "air": "Monday, October 26",
+      "slot": "6:30 a.m. ET",
+      "title": "Weekend catch-up: GPT-6.1 Terra rolls out, Claude for nonprofits expands",
+      "dek": "Weekend coverage. OpenAI Terra, Anthropic nonprofits, quiet labs elsewhere.",
+      "audio": "b64:https://raw.githubusercontent.com/TodorPapazov/good-morning-ai/main/audio/2026-10-26.b64",
+      "host": "Leo Ward",
+      "show": "Good Morning AI",
+      "clock": {
+        "duration": 55.0,
+        "starts": {
+          "open": 0.0,
+          "spacex": 8.0,
+          "anthropic": 18.0,
+          "openai": 28.0,
+          "nvidia": 40.0,
+          "google": 45.0,
+          "close": 50.0
+        }
+      },
+      "sections": [
+        {
+          "id": "open",
+          "kicker": "Cold open",
+          "headline": "Monday weekend catch-up",
+          "dek": "Everything since Friday through Monday 6:30 a.m. ET.",
+          "reaction": "",
+          "paragraphs": [
+            "Good morning. This is Leo Ward with Good Morning AI. Monday, October twenty-sixth. This is the weekend catch-up."
+          ],
+          "sources": []
+        },
+        {
+          "id": "spacex",
+          "kicker": "SpaceX / xAI",
+          "headline": "Quiet on launches; Elon active on other topics",
+          "dek": "No new launch reported over the weekend.",
+          "reaction": "Labs quiet on major AI announcements.",
+          "paragraphs": [
+            "SpaceX and xAI were quiet on new launches over the weekend. Elon Musk posted on various topics including product feedback."
+          ],
+          "sources": [
+            {
+              "name": "Elon Musk",
+              "handle": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2115146400988369300"
+            }
+          ]
+        },
+        {
+          "id": "anthropic",
+          "kicker": "Anthropic",
+          "headline": "Claude for Nonprofits expands",
+          "dek": "Over 25,000 nonprofits using Claude; new skills plugin.",
+          "reaction": "Support for small teams.",
+          "paragraphs": [
+            "Anthropic expanded Claude for Nonprofits. More than twenty-five thousand nonprofits now use Claude, mostly small local teams. They are adding skills for fundraising, marketing, and hiring."
+          ],
+          "sources": [
+            {
+              "name": "Claude",
+              "handle": "@claudeai",
+              "href": "https://x.com/claudeai/status/2114780227465338985"
+            }
+          ]
+        },
+        {
+          "id": "openai",
+          "kicker": "OpenAI",
+          "headline": "GPT-6.1 Terra rolls out",
+          "dek": "Available to Plus, Pro, Enterprise, Edu and via API.",
+          "reaction": "New model access.",
+          "paragraphs": [
+            "OpenAI announced GPT-six point one Terra rolling out to Plus, Pro, Enterprise, and Edu users in ChatGPT and Codex, available via the API as gpt-6.1-terra."
+          ],
+          "sources": [
+            {
+              "name": "OpenAI",
+              "handle": "@OpenAI",
+              "href": "https://x.com/OpenAI/status/2114780720170164735"
+            }
+          ]
+        },
+        {
+          "id": "nvidia",
+          "kicker": "Nvidia",
+          "headline": "Quiet over the weekend",
+          "dek": "No major new posts.",
+          "reaction": "Labs were quiet.",
+          "paragraphs": [
+            "Nvidia was quiet overnight on major announcements."
+          ],
+          "sources": []
+        },
+        {
+          "id": "google",
+          "kicker": "Google",
+          "headline": "Quiet on AI fronts",
+          "dek": "No major AI posts over the weekend.",
+          "reaction": "Labs were quiet.",
+          "paragraphs": [
+            "Google was quiet on AI fronts over the weekend."
+          ],
+          "sources": []
+        },
+        {
+          "id": "close",
+          "kicker": "Close",
+          "headline": "Weekend picture",
+          "dek": "Model rollout and nonprofit expansion.",
+          "reaction": "",
+          "paragraphs": [
+            "That is the weekend catch-up. Have a good day."
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
+      "id": "2026-10-25",
+      "air": "Sunday, October 25",
+      "slot": "6:30 a.m. ET",
+      "title": "Quiet overnight; Nvidia pushes Europe\u2019s AI economy",
+      "dek": "Most labs silent overnight. Nvidia at GTC Berlin. Elon shares Grok Bot note.",
+      "audio": "b64:https://raw.githubusercontent.com/TodorPapazov/good-morning-ai/main/audio/2026-10-25.b64",
+      "host": "Leo Ward",
+      "show": "Good Morning AI",
+      "clock": {
+        "duration": 63.4,
+        "starts": {
+          "open": 0.0,
+          "spacex": 9.7,
+          "anthropic": 25.6,
+          "openai": 31.8,
+          "nvidia": 37.0,
+          "google": 53.0,
+          "close": 59.6
+        }
+      },
+      "sections": [
+        {
+          "id": "open",
+          "kicker": "Cold open",
+          "headline": "Sunday morning roundup",
+          "dek": "The last twenty-four hours in AI and space.",
+          "reaction": "",
+          "paragraphs": [
+            "Good morning. This is Leo Ward with Good Morning AI. Sunday, October twenty-fifth. The last twenty-four hours were relatively quiet across the major labs."
+          ],
+          "sources": []
+        },
+        {
+          "id": "spacex",
+          "kicker": "SpaceX / xAI",
+          "headline": "No new posts; Elon shares Grok Bot",
+          "dek": "Labs quiet. Musk encourages trying Grok Bot as personal AI staff.",
+          "reaction": "No new launch or major announcement overnight.",
+          "paragraphs": [
+            "SpaceX and xAI were quiet overnight. No new posts from the official accounts. Elon Musk did share a note encouraging people to try Grok Bot, after a discussion describing it as essentially your own staff of AI agents for content, research, calendar and more."
+          ],
+          "sources": [
+            {
+              "name": "Elon Musk",
+              "handle": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2113996858842563006"
+            }
+          ]
+        },
+        {
+          "id": "anthropic",
+          "kicker": "Anthropic",
+          "headline": "Quiet overnight",
+          "dek": "No new posts or announcements in the window.",
+          "reaction": "Labs were quiet.",
+          "paragraphs": [
+            "Anthropic was quiet overnight. No new announcements or posts from the official accounts in the last twenty-four hours."
+          ],
+          "sources": []
+        },
+        {
+          "id": "openai",
+          "kicker": "OpenAI",
+          "headline": "Quiet overnight",
+          "dek": "No new posts from OpenAI accounts.",
+          "reaction": "Labs were quiet.",
+          "paragraphs": [
+            "OpenAI was also quiet. No new posts from the official OpenAI accounts overnight."
+          ],
+          "sources": []
+        },
+        {
+          "id": "nvidia",
+          "kicker": "Nvidia",
+          "headline": "Europe\u2019s AI economy at GTC Berlin",
+          "dek": "Jensen Huang on building Europe\u2019s own AI with existing expertise.",
+          "reaction": "Focus on regional AI build-out.",
+          "paragraphs": [
+            "Nvidia posted from GTC Berlin. Jensen Huang noted that Europe has spent generations mastering science, engineering and manufacturing, and that knowledge can now power AI of its own. He said, let\u2019s work together to build Europe\u2019s AI economy and put AI to work."
+          ],
+          "sources": [
+            {
+              "name": "NVIDIA",
+              "handle": "@nvidia",
+              "href": "https://x.com/nvidia/status/2114105704089100458"
+            }
+          ]
+        },
+        {
+          "id": "google",
+          "kicker": "Google",
+          "headline": "Quiet on AI fronts",
+          "dek": "No major AI posts; entertainment promotions instead.",
+          "reaction": "Labs were quiet on new AI developments.",
+          "paragraphs": [
+            "Google was quiet on AI fronts overnight. Their posts focused on entertainment promotions rather than new AI developments."
+          ],
+          "sources": []
+        },
+        {
+          "id": "close",
+          "kicker": "Close",
+          "headline": "Overnight picture",
+          "dek": "A quieter day across the labs.",
+          "reaction": "",
+          "paragraphs": [
+            "That is the overnight picture. A quieter day. Have a good day."
+          ],
+          "sources": []
+        }
+      ]
+    }
+  ]
+}
