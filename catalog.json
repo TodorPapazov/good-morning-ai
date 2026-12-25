@@ -1,6 +1,124 @@
 {
   "episodes": [
     {
+      "id": "2026-12-25",
+      "air": "Friday, December 25",
+      "slot": "6:30 a.m. ET",
+      "title": "Grok 4.8 progress, Gemini Helium holiday dance, quiet labs",
+      "dek": "Previous 24 hours: xAI model update and 2027 superintelligence note, Google robot dance, quiet Anthropic OpenAI Nvidia, no launch.",
+      "audio": "b64:https://raw.githubusercontent.com/TodorPapazov/good-morning-ai/main/audio/2026-12-25.b64",
+      "host": "Leo Ward",
+      "show": "Good Morning AI",
+      "clock": {
+        "duration": 65.0,
+        "starts": {
+          "open": 0.0,
+          "spacex": 8.0,
+          "anthropic": 35.0,
+          "openai": 40.0,
+          "nvidia": 45.0,
+          "google": 50.0,
+          "close": 58.0
+        }
+      },
+      "sections": [
+        {
+          "id": "open",
+          "kicker": "Cold open",
+          "headline": "Friday morning roundup",
+          "dek": "The previous twenty-four hours in AI and space.",
+          "reaction": "",
+          "paragraphs": [
+            "Good morning. This is Leo Ward with Good Morning AI. Friday, December twenty-fifth. Covering the previous twenty-four hours ending six-thirty a.m. Eastern today."
+          ],
+          "sources": []
+        },
+        {
+          "id": "spacex",
+          "kicker": "SpaceX / xAI",
+          "headline": "Grok 4.8 looped model progress; no launch",
+          "dek": "1.8T model in RL, beta after Christmas; 3.6T training; 2027 superintelligence note.",
+          "reaction": "Model climbing. No new launch.",
+          "paragraphs": [
+            "SpaceX and xAI: Elon Musk announced that the one point eight T looped model for Grok four point eight far outperformed the previous and is in reinforcement learning, climbing fast. A beta version will release shortly after Christmas. The three point six T looped model has started training. He noted digital super intelligence will exceed almost all humans at everything in 2027. No new launch overnight; next Starlink is targeted for Saturday."
+          ],
+          "sources": [
+            {
+              "name": "Elon Musk",
+              "handle": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2136222634945790377"
+            },
+            {
+              "name": "Elon Musk",
+              "handle": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2136330436267622853"
+            }
+          ]
+        },
+        {
+          "id": "anthropic",
+          "kicker": "Anthropic",
+          "headline": "Quiet overnight",
+          "dek": "No new posts.",
+          "reaction": "Labs were quiet.",
+          "paragraphs": [
+            "Anthropic was quiet overnight."
+          ],
+          "sources": []
+        },
+        {
+          "id": "openai",
+          "kicker": "OpenAI",
+          "headline": "Quiet overnight",
+          "dek": "No new posts.",
+          "reaction": "Labs were quiet.",
+          "paragraphs": [
+            "OpenAI was quiet overnight."
+          ],
+          "sources": []
+        },
+        {
+          "id": "nvidia",
+          "kicker": "Nvidia",
+          "headline": "Quiet overnight",
+          "dek": "No new posts.",
+          "reaction": "Labs were quiet.",
+          "paragraphs": [
+            "Nvidia was quiet overnight."
+          ],
+          "sources": []
+        },
+        {
+          "id": "google",
+          "kicker": "Google",
+          "headline": "Gemini Helium holiday dance with tiny bots",
+          "dek": "Beat-synced moves using Antigravity plugin.",
+          "reaction": "Festive robotics demo.",
+          "paragraphs": [
+            "Google DeepMind showed Gemini Helium choreographing a live holiday dance with four tiny bots. Using the new Human-Robot Interaction plugin in Google Antigravity, it turns audio tracks into beat-synced moves."
+          ],
+          "sources": [
+            {
+              "name": "Google DeepMind",
+              "handle": "@GoogleDeepMind",
+              "href": "https://x.com/GoogleDeepMind/status/2136144985380864079"
+            }
+          ]
+        },
+        {
+          "id": "close",
+          "kicker": "Close",
+          "headline": "Overnight picture",
+          "dek": "Model progress, festive robots, quiet labs.",
+          "reaction": "",
+          "paragraphs": [
+            "That is the overnight picture on Christmas morning. Have a good day."
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-24",
       "air": "Thursday, December 24",
       "slot": "6:30 a.m. ET",
