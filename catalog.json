@@ -1,6 +1,133 @@
 {
   "episodes": [
     {
+      "id": "2026-12-28",
+      "air": "Monday, December 28",
+      "slot": "6:30 a.m. ET",
+      "title": "Weekend catch-up: Starlink launch, Grok Bot employee, quiet labs",
+      "dek": "Weekend catch-up since Friday. SpaceX Starlink from California, Grok 1.8T chip design and Bot stories, quiet Anthropic OpenAI Nvidia Google.",
+      "audio": "b64:https://raw.githubusercontent.com/TodorPapazov/good-morning-ai/main/audio/2026-12-28.b64",
+      "host": "Leo Ward",
+      "show": "Good Morning AI",
+      "clock": {
+        "duration": 55.0,
+        "starts": {
+          "open": 0.0,
+          "spacex": 8.0,
+          "anthropic": 30.0,
+          "openai": 35.0,
+          "nvidia": 40.0,
+          "google": 45.0,
+          "close": 50.0
+        }
+      },
+      "sections": [
+        {
+          "id": "open",
+          "kicker": "Cold open",
+          "headline": "Monday weekend catch-up",
+          "dek": "Everything since Friday through Monday 6:30 a.m. ET.",
+          "reaction": "",
+          "paragraphs": [
+            "Good morning. This is Leo Ward with Good Morning AI. Monday, December twenty-eighth. This is the weekend catch-up. Covering everything since Friday's show, Saturday and Sunday through Monday six-thirty a.m. Eastern."
+          ],
+          "sources": []
+        },
+        {
+          "id": "spacex",
+          "kicker": "SpaceX / xAI",
+          "headline": "Falcon 9 Starlink launch; Grok Bot as employee; 1.8T chip design",
+          "dek": "27 satellites from California; Bot saved $900 on insurance; model exceeds frontiers on chips.",
+          "reaction": "Launch went up. Agents in action. Model progress.",
+          "paragraphs": [
+            "SpaceX launched a Falcon 9 with twenty-seven Starlink satellites from California over the weekend. Deployment was confirmed. Elon Musk shared that Grok one point eight T is meeting or exceeding all frontier models at real-world chip design. He encouraged treating Grok Bot as a super smart employee, noting a story where it helped save nine hundred dollars on a health insurance claim by finding the clause and debating with the provider. He also posted about Souper Intelligence."
+          ],
+          "sources": [
+            {
+              "name": "SpaceX",
+              "handle": "@SpaceX",
+              "href": "https://x.com/SpaceX/status/2136975877590450682"
+            },
+            {
+              "name": "SpaceX",
+              "handle": "@SpaceX",
+              "href": "https://x.com/SpaceX/status/2136968018433642959"
+            },
+            {
+              "name": "Elon Musk",
+              "handle": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2137253348294434837"
+            },
+            {
+              "name": "Elon Musk",
+              "handle": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2137416651914317937"
+            },
+            {
+              "name": "Elon Musk",
+              "handle": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2137420498883756352"
+            }
+          ]
+        },
+        {
+          "id": "anthropic",
+          "kicker": "Anthropic",
+          "headline": "Quiet over the weekend",
+          "dek": "No new posts in the window.",
+          "reaction": "Labs were quiet.",
+          "paragraphs": [
+            "Anthropic was quiet over the weekend."
+          ],
+          "sources": []
+        },
+        {
+          "id": "openai",
+          "kicker": "OpenAI",
+          "headline": "Quiet over the weekend",
+          "dek": "No new posts in the window.",
+          "reaction": "Labs were quiet.",
+          "paragraphs": [
+            "OpenAI was quiet over the weekend."
+          ],
+          "sources": []
+        },
+        {
+          "id": "nvidia",
+          "kicker": "Nvidia",
+          "headline": "Quiet over the weekend",
+          "dek": "No major posts.",
+          "reaction": "Labs were quiet.",
+          "paragraphs": [
+            "Nvidia was quiet over the weekend."
+          ],
+          "sources": []
+        },
+        {
+          "id": "google",
+          "kicker": "Google",
+          "headline": "Quiet on AI fronts",
+          "dek": "No major AI posts over the weekend.",
+          "reaction": "Labs were quiet.",
+          "paragraphs": [
+            "Google was quiet on AI fronts over the weekend."
+          ],
+          "sources": []
+        },
+        {
+          "id": "close",
+          "kicker": "Close",
+          "headline": "Weekend picture",
+          "dek": "Launch, Grok progress, quiet labs.",
+          "reaction": "",
+          "paragraphs": [
+            "That is the weekend catch-up. Have a good day."
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-25",
       "air": "Friday, December 25",
       "slot": "6:30 a.m. ET",
