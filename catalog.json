@@ -1,6 +1,134 @@
 {
   "episodes": [
     {
+      "id": "2026-12-29",
+      "air": "Tuesday, December 29",
+      "slot": "6:30 a.m. ET",
+      "title": "Starship catch on Tower 2, quiet labs overnight",
+      "dek": "Previous 24 hours: SpaceX catches Super Heavy and Starship on Flight 16, Elon on Nvidia and medical AI, quiet Anthropic OpenAI Nvidia Google.",
+      "audio": "b64:https://raw.githubusercontent.com/TodorPapazov/good-morning-ai/main/audio/2026-12-29.b64",
+      "host": "Leo Ward",
+      "show": "Good Morning AI",
+      "clock": {
+        "duration": 70.0,
+        "starts": {
+          "open": 0.0,
+          "spacex": 8.0,
+          "anthropic": 35.0,
+          "openai": 40.0,
+          "nvidia": 45.0,
+          "google": 50.0,
+          "close": 55.0
+        }
+      },
+      "sections": [
+        {
+          "id": "open",
+          "kicker": "Cold open",
+          "headline": "Tuesday morning roundup",
+          "dek": "The previous twenty-four hours in AI and space.",
+          "reaction": "",
+          "paragraphs": [
+            "Good morning. This is Leo Ward with Good Morning AI. Tuesday, December twenty-ninth. Covering the previous twenty-four hours ending six-thirty a.m. Eastern today."
+          ],
+          "sources": []
+        },
+        {
+          "id": "spacex",
+          "kicker": "SpaceX / xAI",
+          "headline": "Catching Super Heavy and Starship on Tower 2; no new launch",
+          "dek": "Flight 16 catch at Starbase. Elon on best year, Nvidia pricing, medical AI checks.",
+          "reaction": "Major catch success. No launch overnight.",
+          "paragraphs": [
+            "SpaceX shared footage of catching Super Heavy and Starship on Tower 2 at Starbase on Flight 16. Elon Musk called it the best year ever. He noted we are paying the same price as everyone else with Nvidia, which is rigorous about consistent pricing, and we are developing the Starmind version of the VR with Nvidia. He also advised it is important to triple-check all medical results and conclusions with all the best AIs, as doctors are often wrong. No new launch in this window."
+          ],
+          "sources": [
+            {
+              "name": "SpaceX",
+              "handle": "@SpaceX",
+              "href": "https://x.com/SpaceX/status/2137666073067430140"
+            },
+            {
+              "name": "Elon Musk",
+              "handle": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2137772820138786909"
+            },
+            {
+              "name": "Elon Musk",
+              "handle": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2137784052581339511"
+            },
+            {
+              "name": "Elon Musk",
+              "handle": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2137785198687506879"
+            }
+          ]
+        },
+        {
+          "id": "anthropic",
+          "kicker": "Anthropic",
+          "headline": "Quiet overnight",
+          "dek": "No new posts.",
+          "reaction": "Labs were quiet.",
+          "paragraphs": [
+            "Anthropic was quiet overnight."
+          ],
+          "sources": []
+        },
+        {
+          "id": "openai",
+          "kicker": "OpenAI",
+          "headline": "Quiet overnight",
+          "dek": "No new posts.",
+          "reaction": "Labs were quiet.",
+          "paragraphs": [
+            "OpenAI was quiet overnight."
+          ],
+          "sources": []
+        },
+        {
+          "id": "nvidia",
+          "kicker": "Nvidia",
+          "headline": "Minor post",
+          "dek": "Simple emoji, no major news.",
+          "reaction": "Labs were quiet.",
+          "paragraphs": [
+            "Nvidia AI posted a simple running emoji with no major announcements."
+          ],
+          "sources": [
+            {
+              "name": "NVIDIA AI",
+              "handle": "@NVIDIAAI",
+              "href": "https://x.com/NVIDIAAI/status/2137721694903234661"
+            }
+          ]
+        },
+        {
+          "id": "google",
+          "kicker": "Google",
+          "headline": "Quiet overnight",
+          "dek": "No new posts.",
+          "reaction": "Labs were quiet.",
+          "paragraphs": [
+            "Google was quiet overnight."
+          ],
+          "sources": []
+        },
+        {
+          "id": "close",
+          "kicker": "Close",
+          "headline": "Overnight picture",
+          "dek": "Catch success, quiet labs.",
+          "reaction": "",
+          "paragraphs": [
+            "That is the overnight picture. Have a good day."
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-28",
       "air": "Monday, December 28",
       "slot": "6:30 a.m. ET",
