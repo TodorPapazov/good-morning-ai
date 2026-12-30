@@ -1,6 +1,145 @@
 {
   "episodes": [
     {
+      "id": "2026-12-30",
+      "air": "Wednesday, December 30",
+      "slot": "6:30 a.m. ET",
+      "title": "Lunarlink for the Moon, agent oversight, Agile Deliberation",
+      "dek": "Previous 24 hours: SpaceX Lunarlink, Elon on research and Starship recovery, Nvidia agent eyes and Planet interview, Google Agile Deliberation, quiet Anthropic and OpenAI. No launch.",
+      "audio": "b64:https://raw.githubusercontent.com/TodorPapazov/good-morning-ai/main/audio/2026-12-30.b64",
+      "host": "Leo Ward",
+      "show": "Good Morning AI",
+      "clock": {
+        "duration": 85.0,
+        "starts": {
+          "open": 0.0,
+          "spacex": 10.0,
+          "anthropic": 40.0,
+          "openai": 45.0,
+          "nvidia": 50.0,
+          "google": 65.0,
+          "close": 78.0
+        }
+      },
+      "sections": [
+        {
+          "id": "open",
+          "kicker": "Cold open",
+          "headline": "Wednesday morning roundup",
+          "dek": "The previous twenty-four hours in AI and space.",
+          "reaction": "",
+          "paragraphs": [
+            "Good morning. This is Leo Ward with Good Morning AI. Wednesday, December thirtieth. Covering the previous twenty-four hours ending six-thirty a.m. Eastern today."
+          ],
+          "sources": []
+        },
+        {
+          "id": "spacex",
+          "kicker": "SpaceX / xAI",
+          "headline": "Lunarlink for Moon communications; research notes; no launch",
+          "dek": "Building on Starlink for cislunar connectivity. Elon on SpaceX research and inviting joins. No new launch.",
+          "reaction": "Moon infrastructure progress. No launch overnight.",
+          "paragraphs": [
+            "SpaceX announced Lunarlink, building on the technologies used by Starlink to provide the communications backbone between the Earth and the Moon and enable high-speed connectivity anywhere on the lunar surface and in cislunar space for future explorers and self-growing cities. Elon Musk stressed that it is important to have Internet and GPS for the Moon civilization. He also discussed that SpaceX and Tesla do an incredible amount of research, noting Starship now being the first ever fully recovered orbital rocket is the culmination of that work, and invited people to join the SpaceX AI team working on the new C++ training stack. No new launch in this window."
+          ],
+          "sources": [
+            {
+              "name": "SpaceX",
+              "handle": "@SpaceX",
+              "href": "https://x.com/SpaceX/status/2137941292189372851"
+            },
+            {
+              "name": "Elon Musk",
+              "handle": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2138061014746997185"
+            },
+            {
+              "name": "Elon Musk",
+              "handle": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2138183686206173687"
+            },
+            {
+              "name": "Elon Musk",
+              "handle": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2138088310027563104"
+            }
+          ]
+        },
+        {
+          "id": "anthropic",
+          "kicker": "Anthropic",
+          "headline": "Quiet overnight",
+          "dek": "No new posts.",
+          "reaction": "Labs were quiet.",
+          "paragraphs": [
+            "Anthropic was quiet overnight."
+          ],
+          "sources": []
+        },
+        {
+          "id": "openai",
+          "kicker": "OpenAI",
+          "headline": "Quiet overnight",
+          "dek": "No new posts.",
+          "reaction": "Labs were quiet.",
+          "paragraphs": [
+            "OpenAI was quiet overnight."
+          ],
+          "sources": []
+        },
+        {
+          "id": "nvidia",
+          "kicker": "Nvidia",
+          "headline": "Agent second set of eyes; Planet interview",
+          "dek": "Independent checker for agent activity. Interview on space and AI.",
+          "reaction": "Tools for safer agents.",
+          "paragraphs": [
+            "Nvidia AI posted about giving AI agents a second set of eyes. An independent system can check agent activity, allow it, block it, or flag it for human review. They also shared an interview with Planet\u2019s Chief Technologist and VP of Spacecraft on space, AI, and life outside of work."
+          ],
+          "sources": [
+            {
+              "name": "NVIDIA AI",
+              "handle": "@NVIDIAAI",
+              "href": "https://x.com/NVIDIAAI/status/2137998967174783134"
+            },
+            {
+              "name": "NVIDIA",
+              "handle": "@nvidia",
+              "href": "https://x.com/nvidia/status/2137968834586055008"
+            }
+          ]
+        },
+        {
+          "id": "google",
+          "kicker": "Google",
+          "headline": "Agile Deliberation for subjective concepts",
+          "dek": "Open-source framework for human-AI collaboration on gray areas.",
+          "reaction": "Better alignment on fuzzy preferences.",
+          "paragraphs": [
+            "Google AI introduced Agile Deliberation, an open-source framework from Google Research. It shifts human-in-the-loop machine learning from a one-way street into a two-way collaboration. The AI probes for gray areas on subjective concepts like healthy food or inspiring art, and updates its rules based on natural feedback, outperforming baselines while reducing prompt fatigue."
+          ],
+          "sources": [
+            {
+              "name": "Google AI",
+              "handle": "@GoogleAI",
+              "href": "https://x.com/GoogleAI/status/2137940655716356180"
+            }
+          ]
+        },
+        {
+          "id": "close",
+          "kicker": "Close",
+          "headline": "Overnight picture",
+          "dek": "Moon links, agent tools, deliberation framework, quiet labs.",
+          "reaction": "",
+          "paragraphs": [
+            "That is the overnight picture. Have a good day."
+          ],
+          "sources": []
+        }
+      ]
+    },
+    {
       "id": "2026-12-29",
       "air": "Tuesday, December 29",
       "slot": "6:30 a.m. ET",
