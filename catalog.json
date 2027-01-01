@@ -1,1 +1,143 @@
-PLACEHOLDER_WILL_FAIL
+{
+  "episodes": [
+    {
+      "id": "2027-01-01",
+      "air": "Friday, January 1",
+      "slot": "6:30 a.m. ET",
+      "title": "Grok 5 notes, Anthropic privacy apology, River-1 open model",
+      "dek": "Previous 24 hours: xAI Grok 5 training and game potential, Anthropic privacy apology, Nvidia on River-1-Base and CES, quiet OpenAI and Google. No launch.",
+      "audio": "b64:https://raw.githubusercontent.com/TodorPapazov/good-morning-ai/main/audio/2027-01-01.b64",
+      "host": "Leo Ward",
+      "show": "Good Morning AI",
+      "clock": {
+        "duration": 110.0,
+        "starts": {
+          "open": 0.0,
+          "spacex": 10.0,
+          "anthropic": 50.0,
+          "openai": 75.0,
+          "nvidia": 80.0,
+          "google": 100.0,
+          "close": 105.0
+        }
+      },
+      "sections": [
+        {
+          "id": "open",
+          "kicker": "Cold open",
+          "headline": "Friday morning roundup",
+          "dek": "The previous twenty-four hours in AI and space.",
+          "reaction": "",
+          "paragraphs": [
+            "Good morning. This is Leo Ward with Good Morning AI. Friday, January first. Covering the previous twenty-four hours ending six-thirty a.m. Eastern today."
+          ],
+          "sources": []
+        },
+        {
+          "id": "spacex",
+          "kicker": "SpaceX / xAI",
+          "headline": "Grok 5 training notes and game potential; no launch",
+          "dek": "Started Dec 12. Not distilled from Anthropic. Swarm in SF for games.",
+          "reaction": "Strong model progress. No launch overnight.",
+          "paragraphs": [
+            "Elon Musk noted Grok 5 only started training on December twelfth. It scores high on transparency and informativeness. He said it is not distilled from Anthropic. He highlighted a Grok 5 swarm racing through San Francisco with game potential, multiplayer and NPCs talking like real people, humor like Silicon Valley. Training in BF16, inference in MXFP8. Happy 2027, this year will be a banger. No new launch in this window."
+          ],
+          "sources": [
+            {
+              "name": "Elon Musk",
+              "handle": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2138774005779755413"
+            },
+            {
+              "name": "Elon Musk",
+              "handle": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2138801526424707371"
+            },
+            {
+              "name": "Elon Musk",
+              "handle": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2138790650787061889"
+            },
+            {
+              "name": "Elon Musk",
+              "handle": "@elonmusk",
+              "href": "https://x.com/elonmusk/status/2138899035448611061"
+            }
+          ]
+        },
+        {
+          "id": "anthropic",
+          "kicker": "Anthropic",
+          "headline": "Privacy apology from head of engineering",
+          "dek": "Two incidents, plans for principles and audits.",
+          "reaction": "Transparency on past issues.",
+          "paragraphs": [
+            "Rahul Patil, head of engineering, apologized for privacy incidents. Two issues involved a fraud prevention test and chat titles and location data shared with a provider. They will publish principles, audit vendors and data practices, and increase staffing. Posted on New Year's Eve."
+          ],
+          "sources": [
+            {
+              "name": "Anthropic",
+              "handle": "@AnthropicAI",
+              "href": "https://x.com/AnthropicAI/status/2138823724597948788"
+            }
+          ]
+        },
+        {
+          "id": "openai",
+          "kicker": "OpenAI",
+          "headline": "Quiet overnight",
+          "dek": "No new posts.",
+          "reaction": "Labs were quiet.",
+          "paragraphs": [
+            "OpenAI was quiet overnight."
+          ],
+          "sources": []
+        },
+        {
+          "id": "nvidia",
+          "kicker": "Nvidia",
+          "headline": "River-1-Base open model; CES teaser",
+          "dek": "2.66T param model on GB300s. CES side quest.",
+          "reaction": "Open weights progress.",
+          "paragraphs": [
+            "Nvidia AI congratulated River AI on River-1-Base, a 2.66 trillion parameter open-weight model pretrained from scratch on NVIDIA GB300 GPUs by a team of four in 60 days. They also promoted a CES 2027 side quest."
+          ],
+          "sources": [
+            {
+              "name": "NVIDIA AI",
+              "handle": "@NVIDIAAI",
+              "href": "https://x.com/NVIDIAAI/status/2138703305237041183"
+            },
+            {
+              "name": "NVIDIA",
+              "handle": "@nvidia",
+              "href": "https://x.com/nvidia/status/2138685368434036912"
+            }
+          ]
+        },
+        {
+          "id": "google",
+          "kicker": "Google",
+          "headline": "Quiet overnight",
+          "dek": "No new posts.",
+          "reaction": "Labs were quiet.",
+          "paragraphs": [
+            "Google was quiet overnight."
+          ],
+          "sources": []
+        },
+        {
+          "id": "close",
+          "kicker": "Close",
+          "headline": "Overnight picture",
+          "dek": "Grok 5, privacy note, open model, quiet labs.",
+          "reaction": "",
+          "paragraphs": [
+            "That is the overnight picture. Have a good day."
+          ],
+          "sources": []
+        }
+      ]
+    }
+  ]
+}
